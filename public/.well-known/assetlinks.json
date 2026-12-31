@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.web.pulseai_9f3a2.twa",
+        "sha256_cert_fingerprints": ["21:5D:87:5F:0F:4C:D0:95:D5:B9:1B:CE:38:EB:E7:6E:73:E0:EC:01:3F:48:79:AD:E1:83:7D:21:F6:FB:7A:49"]
+      }
+    }]

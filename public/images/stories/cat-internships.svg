@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#0C4A6E"/>
+      <stop offset="100%" stop-color="#065F46"/>
+    </linearGradient>
+    <radialGradient id="archGlow" cx="62%" cy="38%" r="36%">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0C4A6E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arch" x1="420" y1="120" x2="640" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="50%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="step" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#archGlow)"/>
+  <!-- Horizon rings -->
+  <circle cx="535" cy="285" r="190" stroke="#BAE6FD" stroke-opacity="0.12" stroke-width="2"/>
+  <circle cx="535" cy="285" r="140" stroke="#6EE7B7" stroke-opacity="0.18" stroke-width="2"/>
+  <!-- Soft hillside silhouette -->
+  <path d="M0 470 Q 260 390, 520 440 T 800 400 L 800 600 L 0 600 Z" fill="#062238" opacity="0.65"/>
+  <!-- Luminous doorway arch -->
+  <path d="M445 450 L445 265 A90 90 0 0 1 625 265 L625 450 Z" fill="url(#arch)" opacity="0.92"/>
+  <path d="M472 450 L472 272 A63 63 0 0 1 598 272 L598 450 Z" fill="#0B2545" opacity="0.68"/>
+  <path d="M495 450 L495 278 A40 40 0 0 1 575 278 L575 450 Z" fill="#A7F3D0" opacity="0.32"/>
+  <!-- Ascending stepping stones / bridge -->
+  <rect x="86" y="456" width="84" height="22" rx="11" fill="url(#step)" opacity="0.72"/>
+  <rect x="172" y="416" width="96" height="22" rx="11" fill="url(#step)" opacity="0.8"/>
+  <rect x="268" y="376" width="108" height="22" rx="11" fill="url(#step)" opacity="0.88"/>
+  <rect x="372" y="338" width="122" height="22" rx="11" fill="#A7F3D0" opacity="0.95"/>
+  <!-- Rising career beam & geometric beacons -->
+  <path d="M110 436 Q 260 365, 535 270" stroke="#E0F2FE" stroke-width="3" stroke-dasharray="8 8" opacity="0.55"/>
+  <circle cx="128" cy="442" r="9" fill="#E0F2FE"/>
+  <circle cx="220" cy="402" r="10" fill="#7DD3FC"/>
+  <circle cx="322" cy="362" r="11" fill="#6EE7B7"/>
+  <circle cx="535" cy="252" r="16" fill="#FEF3C7" opacity="0.95"/>
+  <!-- Floating subtle shapes -->
+  <rect x="150" y="160" width="54" height="54" rx="14" stroke="#7DD3FC" stroke-opacity="0.35" stroke-width="2.5" transform="rotate(16 177 187)"/>
+  <circle cx="280" cy="190" r="10" fill="#6EE7B7" opacity="0.65"/>
+  <circle cx="702" cy="172" r="14" fill="#38BDF8" opacity="0.45"/>
+</svg>

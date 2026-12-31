@@ -1,0 +1,101 @@
+{
+  "id": "/",
+  "name": "QuickRead — Tech, AI, Jobs & Govt Exams Brief",
+  "short_name": "QuickRead",
+  "description": "High-signal short-form news reader for AI, programming languages, IT jobs, internships, hackathons, and Indian govt exam updates.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#050507",
+  "theme_color": "#09090b",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "categories": ["news", "education", "productivity"],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "edge_side_panel": {
+    "preferred_width": 432
+  },
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/mobile.png",
+      "sizes": "540x960",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "QuickRead mobile short-news card view"
+    },
+    {
+      "src": "/screenshots/desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "QuickRead desktop editorial reading stage"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Govt Jobs",
+      "short_name": "Govt Jobs",
+      "description": "AP Police, APPSC, Courts, SSC, UPSC & IBPS",
+      "url": "/?tab=govt-jobs",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "IT & Jobs",
+      "short_name": "IT Jobs",
+      "description": "Live software, remote & startup hiring",
+      "url": "/?tab=it-jobs",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Hackathons",
+      "short_name": "Hackathons",
+      "description": "SIH, Unstop & coding competitions",
+      "url": "/?tab=hackathons",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Saved Stories",
+      "short_name": "Saved",
+      "description": "Your Read Later library",
+      "url": "/?tab=saved",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

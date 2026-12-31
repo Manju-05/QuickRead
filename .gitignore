@@ -32,6 +32,17 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# firebase cli cache
+.firebase/
+
+# android signing secrets & build outputs (never commit!)
+*.keystore
+*.jks
+signing-key-info.txt
+*.apk
+*.aab
 
 # vercel
 .vercel

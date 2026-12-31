@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="qrGlow" cx="50%" cy="44%" r="46%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#09090B"/>
+  <rect width="512" height="512" rx="112" fill="url(#qrGlow)"/>
+  <rect x="24" y="24" width="464" height="464" rx="96" stroke="#27272A" stroke-width="6"/>
+  <!-- Stylized Q -->
+  <circle cx="182" cy="252" r="76" stroke="#F8FAFC" stroke-width="34"/>
+  <path d="M214 294 L256 340" stroke="url(#accent)" stroke-width="34" stroke-linecap="round"/>
+  <!-- Stylized R -->
+  <path d="M298 328 V176 H356 C392 176 414 198 414 228 C414 256 394 276 362 280 H298" stroke="#F8FAFC" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M352 280 L414 334" stroke="#F8FAFC" stroke-width="34" stroke-linecap="round"/>
+  <!-- Emerald speed pulse dot -->
+  <circle cx="404" cy="128" r="18" fill="url(#accent)"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="48%" stop-color="#1E3A5F"/>
+      <stop offset="80%" stop-color="#B45309" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="66%" r="34%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#1E3A5F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shield" x1="560" y1="130" x2="670" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <rect width="800" height="600" fill="url(#sun)"/>
+  <!-- Calm sunrise horizon -->
+  <circle cx="400" cy="400" r="145" fill="#FDE68A" opacity="0.22"/>
+  <rect x="0" y="468" width="800" height="132" fill="#0B1220"/>
+  <!-- Civic courthouse dome & colonnade -->
+  <path d="M270 305 A130 120 0 0 1 530 305 Z" fill="#F8FAFC" opacity="0.96"/>
+  <path d="M315 305 A85 110 0 0 1 485 305 Z" fill="#E2E8F0" opacity="0.65"/>
+  <rect x="386" y="152" width="28" height="36" rx="6" fill="#FDE68A"/>
+  <circle cx="400" cy="144" r="12" fill="#F59E0B"/>
+  <!-- Roofline pediment -->
+  <polygon points="180,335 400,275 620,335" fill="#E2E8F0"/>
+  <rect x="172" y="334" width="456" height="22" rx="4" fill="#F8FAFC"/>
+  <!-- Columns -->
+  <rect x="210" y="356" width="26" height="92" fill="#F1F5F9"/>
+  <rect x="268" y="356" width="26" height="92" fill="#E2E8F0"/>
+  <rect x="326" y="356" width="26" height="92" fill="#F1F5F9"/>
+  <rect x="448" y="356" width="26" height="92" fill="#F1F5F9"/>
+  <rect x="506" y="356" width="26" height="92" fill="#E2E8F0"/>
+  <rect x="564" y="356" width="26" height="92" fill="#F1F5F9"/>
+  <!-- Central entrance arch -->
+  <path d="M366 448 L366 392 A34 34 0 0 1 434 392 L434 448 Z" fill="#0F172A" opacity="0.88"/>
+  <!-- Steps -->
+  <rect x="150" y="448" width="500" height="16" rx="3" fill="#CBD5E1"/>
+  <rect x="128" y="464" width="544" height="18" rx="3" fill="#94A3B8"/>
+  <!-- Protective emblem shield (Police & Civil Services) -->
+  <path d="M622 140 L680 162 L674 228 C670 264, 646 284, 622 296 C598 284, 574 264, 570 228 L564 162 Z" fill="url(#shield)" stroke="#FEF3C7" stroke-width="4"/>
+  <path d="M622 182 L632 204 L656 206 L637 222 L643 245 L622 232 L601 245 L607 222 L588 206 L612 204 Z" fill="#0F172A" opacity="0.82"/>
+</svg>

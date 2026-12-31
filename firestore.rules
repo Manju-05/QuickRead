@@ -1,0 +1,83 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isFullAccount() {
+      return isSignedIn() && request.auth.token.firebase.sign_in_provider != 'anonymous';
+    }
+
+    function isValidCategory(category) {
+      return category in [
+        'AI Models',
+        'Agents',
+        'New Languages',
+        'Dev Tools',
+        'Trending on X/HN'
+      ];
+    }
+
+    function isValidBullet(bullet) {
+      return bullet is map
+        && bullet.label is string
+        && bullet.label in ['What happened', 'Why it matters', 'Key takeaway']
+        && bullet.text is string
+        && bullet.text.size() > 0
+        && bullet.text.size() <= 280;
+    }
+
+    function isValidStoryData(data) {
+      return data.headline is string
+        && data.headline.size() > 3
+        && data.headline.size() <= 140
+        && isValidCategory(data.category)
+        && data.sourceName is string
+        && data.sourceName.size() > 0
+        && data.sourceName.size() <= 80
+        && data.sourceUrl is string
+        && data.sourceUrl.matches('^https?://.*')
+        && data.sourceUrl.size() <= 500
+        && data.bullets is list
+        && data.bullets.size() == 3
+        && isValidBullet(data.bullets[0])
+        && isValidBullet(data.bullets[1])
+        && isValidBullet(data.bullets[2])
+        && (!('readTimeSec' in data) || (data.readTimeSec is number && data.readTimeSec >= 5 && data.readTimeSec <= 120));
+    }
+
+    // Shared public news stories for PulseAI
+    // Note: Initial 12 curated stories are already seeded. All new creates require a full (non-anonymous) account.
+    match /artifacts/{appId}/public/data/stories/{storyId} {
+      // Anyone signed in (including anonymous preview) can read stories
+      allow read: if isSignedIn();
+
+      // Only full (Google / Email) authenticated users may publish valid stories owned by their uid
+      allow create: if isFullAccount()
+        && isValidStoryData(request.resource.data)
+        && request.resource.data.authorUid == request.auth.uid
+        && request.resource.data.isCommunity == true;
+
+      // Only the original author may edit or delete their community submission
+      allow update: if isFullAccount()
+        && resource.data.authorUid == request.auth.uid
+        && request.resource.data.authorUid == request.auth.uid
+        && isValidStoryData(request.resource.data);
+
+      allow delete: if isFullAccount()
+        && resource.data.authorUid == request.auth.uid;
+    }
+
+    // Strict per-user private data: preferences, bookmarks, daily read history, streak
+    match /artifacts/{appId}/users/{userId}/{document=**} {
+      allow read, write: if isOwner(userId);
+    }
+  }
+}
