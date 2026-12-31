@@ -1,6 +1,6 @@
 {
   "name": "quickread",
-  "version": "0.1.0",
+  "version": "0.1.0-beta.1",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -8,9 +8,12 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "mobile:sync": "next build && cap sync android"
   },
   "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
     "firebase": "^13.5.1",
     "framer-motion": "^15.0.3",
     "lucide-react": "^1.96.0",
@@ -19,6 +22,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^24.19.5",
     "@types/react": "^19",
